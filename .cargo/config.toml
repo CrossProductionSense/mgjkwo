@@ -1,0 +1,7 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+[target.wasm32v1-none]
+rustflags = ["-C", "target-cpu=mvp"]
+
+[target.wasm32-unknown-unknown]
+rustflags = ["-C", "target-cpu=mvp", "-C", "target-feature=-reference-types"]
+

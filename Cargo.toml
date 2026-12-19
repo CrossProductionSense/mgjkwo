@@ -1,0 +1,26 @@
+[workspace]
+members = [
+    "contracts/shared",
+    "contracts/credit_token",
+    "contracts/credit_factory",
+    "contracts/verification_oracle",
+    "contracts/retirement_registry",
+    "contracts/project_registry",
+    "contracts/governance",
+    "contracts/credit_marketplace",
+    "contracts/credit_bridge",
+    "tests",
+]
+resolver = "2"
+
+[workspace.dependencies]
+soroban-sdk = "20.0.0"
+serde = { version = "1.0", features = ["derive"] }
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+
+[patch.crates-io]
+soroban-sdk-macros = { path = ".patches/soroban-sdk-macros" }
+ethnum = { path = ".patches/ethnum" }
